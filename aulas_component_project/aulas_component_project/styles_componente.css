@@ -1,0 +1,57 @@
+/*
+  Folha de estilos para o componente de aulas.  
+  Define variáveis de cor e estilo para os elementos conforme o passo 3
+  do roteiro【800031560605981†screenshot】. As cores das notas serão
+  definidas dinamicamente via JavaScript no quinto passo, por isso a
+  variável --nota será sobrescrita inline quando necessário.
+*/
+:root {
+  --frequencia: #126ae2;
+  --nota: #126ae2;
+  --prova: #126ae2;
+}
+
+/* Título da aula */
+.titulo_aula {
+  font-weight: bold;
+  font-size: 15px;
+  padding: 0 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Contêiner para os rótulos */
+.lables {
+  display: flex;
+}
+
+.lable-prova,
+.lable-frequencia,
+.lable-nota {
+  background-color: var(--prova);
+  padding: 7px 15px;
+  margin-bottom: 10px;
+  border-radius: 50px;
+  text-align: center;
+  margin-right: 10px;
+}
+
+/* Frequência usa cor própria */
+.lable-frequencia {
+  background-color: var(--frequencia);
+}
+
+/* Nota usa cor própria; a cor será ajustada dinamicamente pelo script */
+.lable-nota {
+  background-color: var(--nota);
+}
+
+/* Estilos para o texto interno dos rótulos */
+.p_lable {
+  font-size: 13px;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
